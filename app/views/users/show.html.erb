@@ -1,0 +1,18 @@
+<h2>マイページ画面</h2>
+
+<table border="1" style="width: 530px; border-collapse: collapse;">
+  <tr>
+    <th style="width: 150px;">名前</th>
+    <td><%= @user.name %></td>
+  </tr>
+  <tr>
+    <th>メールアドレス</th>
+    <td><%= @user.email %></td>
+  </tr>
+</table>
+
+<br>
+
+<%= link_to "ログアウト",
+            destroy_user_session_path,
+            data: { turbo_method: :delete } %>
